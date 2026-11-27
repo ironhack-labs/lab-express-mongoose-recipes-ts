@@ -1,0 +1,26 @@
+{
+  "name": "lab-express-mongoose-recipes",
+  "version": "1.0.0",
+  "description": "LAB express mongoose recipes",
+  "main": "dist/server.js",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "npx tsx watch server.ts"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/morgan": "^1.9.9",
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
