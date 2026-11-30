@@ -57,7 +57,7 @@ We've learned how to use Mongoose to create Schemas and Models and how to use it
 
 ### Iteration 0 | Initial setup
 
-To help you get started quickly, the project comes with the basic setup and all the required files and folders. The `server.ts` already includes a basic server setup and middleware.
+To help you get started quickly, the project comes with the basic setup and all the required files and folders. The `app.ts` already includes a basic server setup and middleware.
 
 
 
@@ -94,16 +94,16 @@ npm run dev
 In order to access and manipulate the data stored in the MongoDB database, we must first establish a connection to the database.
 
 
-1. Import `mongoose` in the `server.ts` file:
+1. Import `mongoose` in the `app.ts` file:
 ```ts
 import mongoose from "mongoose";
 ```
 <br>
 
-2. Set up a `mongoose` connection in the `server.ts` file:
+2. Set up a `mongoose` connection in the `app.ts` file:
 
 ```ts
-// server.ts
+// app.ts
 //...
 
 const MONGODB_URI = "mongodb://127.0.0.1:27017/express-mongoose-recipes-dev";
@@ -137,7 +137,7 @@ Create a `Recipe` model inside of the file `/models/Recipe.model.ts`. The schema
 
 <br>
 
-**Note:** Remember to export the model from the file and import it in `server.ts` to be able to use it.
+**Note:** Remember to export the model from the file and import it in `app.ts` to be able to use it.
 
 <br>
 
@@ -172,7 +172,7 @@ Create a `Recipe` model inside of the file `/models/Recipe.model.ts`. The schema
   ```
 
   ```ts
-  // server.ts
+  // app.ts
 
   // ...
 
@@ -245,7 +245,7 @@ Create a new route `POST` `/recipes` that, upon request, *creates* a new recipe 
   <summary><b>Solution</b></summary>
 
   ```ts
-  // server.ts
+  // app.ts
 
   // ...
 
@@ -338,7 +338,7 @@ Create a new route `GET` `/recipes` that, upon request, *retrieves* all the reci
   <summary><b>Solution</b></summary>
 
   ```ts
-  // server.ts
+  // app.ts
 
   // ...
 
@@ -424,7 +424,7 @@ Create a new route `GET` `/recipes/:id` that, upon request, *retrieves* a specif
   <summary><b>Solution</b></summary>
 
   ```ts
-  // server.ts
+  // app.ts
 
   // ...
 
@@ -511,7 +511,7 @@ Create a new route `PUT` `/recipes/:id` that, upon request, *updates* a specifie
   <summary><b>Solution</b></summary>
 
   ```ts
-  // server.ts
+  // app.ts
 
   // ...
 
@@ -538,10 +538,10 @@ Create a new route `PUT` `/recipes/:id` that, upon request, *updates* a specifie
 
   <br>
 
-  **Tip:** Instead of adding these options to every update query, you can set them as defaults for the whole server. Add the following in `server.ts`, right before the `mongoose.connect()` call:
+  **Tip:** Instead of adding these options to every update query, you can set them as defaults for the whole server. Add the following in `app.ts`, right before the `mongoose.connect()` call:
 
   ```ts
-  // server.ts
+  // app.ts
 
   // ...
 
@@ -624,7 +624,7 @@ Create a new route `DELETE` `/recipes/:id` that, upon request, *deletes* a speci
   <summary><b>Solution</b></summary>
 
   ```ts
-  // server.ts
+  // app.ts
 
   // ...
 

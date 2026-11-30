@@ -3,14 +3,14 @@
   "version": "1.0.0",
   "type": "module",
   "description": "LAB express mongoose recipes",
-  "main": "dist/server.js",
+  "main": "dist/app.js",
   "engines": {
     "node": ">=24"
   },
   "scripts": {
     "build": "tsc",
-    "start": "node dist/server.js",
-    "dev": "npx tsx watch server.ts"
+    "start": "node dist/app.js",
+    "dev": "npx tsx watch app.ts"
   },
   "license": "ISC",
   "dependencies": {
