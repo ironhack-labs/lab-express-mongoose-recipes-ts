@@ -1,6 +1,7 @@
 {
   "name": "lab-express-mongoose-recipes",
   "version": "1.0.0",
+  "type": "module",
   "description": "LAB express mongoose recipes",
   "main": "dist/server.js",
   "engines": {
