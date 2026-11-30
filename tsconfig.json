@@ -4,6 +4,7 @@
     "module": "NodeNext",
     "strict": true,
     "outDir": "./dist",
-    "esModuleInterop": true
+    "esModuleInterop": true,
+    "rewriteRelativeImportExtensions": true
   }
 }
